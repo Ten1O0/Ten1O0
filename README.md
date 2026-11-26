@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Dan Narita</h1>
+<h1 align="center">Hii 👋, I'm Dan Narita</h1>
 <h3 align="center">Cybersecurity Engineering Student @ Universidad Rey Juan Carlos (Madrid, Spain)</h3>
 
 <p align="center">
